@@ -1,0 +1,3 @@
+[submodule "my-leetcode-solutions-rust"]
+	path = my-leetcode-solutions-rust
+	url = git@github.com:NuageTompis/my-leetcode-solutions-rust.git
